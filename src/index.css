@@ -1,0 +1,64 @@
+:root {
+  font-family: 'Trebuchet MS', 'Segoe UI', sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color-scheme: light;
+  color: #2b2622;
+  background:
+    radial-gradient(circle at top left, rgba(255, 234, 211, 0.85), transparent 28%),
+    radial-gradient(circle at 85% 12%, rgba(194, 226, 217, 0.8), transparent 24%),
+    linear-gradient(180deg, #f7efe3 0%, #f4eadc 42%, #efe2d1 100%);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-text-size-adjust: 100%;
+  --ink-strong: #241d17;
+  --ink-soft: #65574c;
+  --accent: #b95934;
+  --accent-deep: #8d4324;
+  --forest: #215646;
+  --line: rgba(109, 79, 58, 0.16);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.14) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.14) 1px, transparent 1px);
+  background-size: 28px 28px;
+  opacity: 0.35;
+  pointer-events: none;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+#root {
+  position: relative;
+  min-height: 100vh;
+}
